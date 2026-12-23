@@ -6,6 +6,11 @@ The dump typically contains SQL statements to create the table, populate it, or 
 
 It requires PHP 8.2 or later.
 
+Supported Versions
+------------------
+
+Version **1.7** is supported. Versions 1.6 and older have reached their end of support and receive no further fixes.
+
 Usage
 -----
 
